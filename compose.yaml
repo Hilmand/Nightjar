@@ -1,0 +1,23 @@
+services:
+  nightjar:
+    build: .
+    container_name: nightjar
+    environment:
+      HOST: 0.0.0.0
+      ALLOW_PUBLIC_LISTEN: "true"
+      PORT: "27017"
+      MAX_CONNECTIONS: "64"
+      MAX_MESSAGE_BYTES: "1048576"
+      IDLE_TIMEOUT_MS: "30000"
+    ports:
+      - "127.0.0.1:27017:27017"
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=16m
+    pids_limit: 64
+    mem_limit: 128m
+    cpus: 0.50

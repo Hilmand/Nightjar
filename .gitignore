@@ -1,0 +1,28 @@
+# Dependencies and package-manager artifacts
+node_modules/
+.npm/
+npm-debug.log*
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and runtime data
+*.log
+events.jsonl
+*.pid
+*.seed
+pids/
+
+# Tests and build outputs
+coverage/
+.nyc_output/
+lib-cov/
+build/
+
+# Editor and operating-system noise
+.DS_Store
+.idea/
+.vscode/
+*.swp

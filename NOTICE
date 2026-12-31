@@ -1,0 +1,5 @@
+Modified-version notice
+
+This distribution was modified on 2026-12-31. Changes include a non-forwarding MongoDB wire-protocol decoy, bounded request handling, metadata-only logging, deployment safeguards, updated runtime configuration, and automated tests.
+
+This notice identifies changes to the software and does not imply endorsement by any third party. See LICENSE for the applicable GNU General Public License version 3 terms.
