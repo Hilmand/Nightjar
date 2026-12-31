@@ -1,9 +1,0 @@
-.git
-node_modules
-npm-debug.log*
-*.log
-coverage
-.nyc_output
-.env
-.env.*
-!.env.example
